@@ -3,7 +3,7 @@
 
 An executive-ready, 2-page interactive **Tableau Public** dashboard analyzing multi-year Global Superstore sales, profitability, YoY growth, and regional performance to support data-driven business decisions.
 
-🔗 **Live Dashboard:** [View on Tableau Public](YOUR_TABLEAU_PUBLIC_LINK_HERE)  
+🔗 **Live Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/nareshwar.perer.s/viz/GlobalSuperstoreDataset_17976099297570/DeepDiveDashboard)  
 📊 **Dataset:** Global Superstore Dataset (`superstore.csv`, sourced from Kaggle)  
 🛠️ **Tools Used:** Tableau Public, PowerPoint / Google Slides, GitHub
 
